@@ -1,4 +1,5 @@
 # furEverFinder
+<img src="https://images.unsplash.com/photo-1514989801080-431fefd6546e" height="400"/>
 
 ### Intro
 furEverFinder is an API for saving and fetching your searches!
@@ -296,5 +297,3 @@ Start a server with `rails s`, and visit `http://localhost:3000/`.
 ### Testing
 
 The test suite is created through RSpec. To run this test suite, run `rspec`. Currently, this repo maintains 100% test coverage.
-
-![]()
