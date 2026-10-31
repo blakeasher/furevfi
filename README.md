@@ -1,5 +1,7 @@
-# furEverFinder
-<img src="https://images.unsplash.com/photo-1514989801080-431fefd6546e" height="400"/>
+<div align="center">
+  <img src="assets/jamie-street-XyGq7VvgUhM-unsplash-sm-square.jpg" style="border-radius: 10px;" width="160"/>
+  <h1>furEverFinder</h1>
+</div>
 
 ### Intro
 furEverFinder is an API for saving and fetching your searches!
@@ -288,4 +290,11 @@ Start a server with `rails s`, and visit `http://localhost:3000/`.
 
 ### Testing
 
-The test suite is created through RSpec. To run this test suite, run `rspec`. Currently, this repo maintains 100% test coverage.
+The test suite is created through RSpec. To run this test suite, run `rspec`. This repo maintains 100% test coverage.
+
+<div align="center">
+  <img src="assets/coverage.png" style="border-radius: 3px;" width="696"/>
+</div>
+
+## Credits
+Photo by <a href="https://unsplash.com/@jamie452">Jamie Street</a> on <a href="https://unsplash.com/photos/golden-retriever-on-wood-stump-XyGq7VvgUhM">Unsplash</a>.
